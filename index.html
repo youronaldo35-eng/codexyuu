@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>百合漫游指南</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="hero-kicker">YURI MANGA GUIDE</p>
+      <h1>百合漫游指南</h1>
+      <p class="hero-sub">一份简单的百合作品安利清单，从经典到新作，慢慢逛。</p>
+    </div>
+    <div class="petals" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <section class="controls">
+      <div class="search-wrap">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input type="search" id="search" placeholder="搜索作品名、作者或简介…" autocomplete="off">
+      </div>
+      <div class="chips" id="chips">
+        <button class="chip active" data-tag="全部">全部</button>
+      </div>
+      <p class="result-count" id="result-count"></p>
+    </section>
+
+    <section class="grid" id="grid"></section>
+  </main>
+
+  <footer>
+    <p>收藏会保存在本地浏览器 · 封面为占位样式</p>
+  </footer>
+
+  <!-- 详情弹窗 -->
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="关闭">&times;</button>
+      <div class="modal-cover" id="modal-cover"></div>
+      <div class="modal-body">
+        <h2 id="modal-title"></h2>
+        <p class="modal-meta" id="modal-meta"></p>
+        <div class="modal-tags" id="modal-tags"></div>
+        <p class="modal-desc" id="modal-desc"></p>
+        <p class="modal-quote" id="modal-quote"></p>
+        <button class="favorite-btn" id="modal-fav">♡ 收藏</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
